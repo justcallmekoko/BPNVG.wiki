@@ -17,3 +17,14 @@ From experience we know that there is a lot of confusion about the catagorizatio
 If you take part in the development or dicussion, please make sure to use accurate and correct terminology to avoid communication errors.
 
 If you are interested in the current status of our work, you are welcome to look up our projects and track our progress. We are also always happy for new like minded people who are able to help us in the development process.
+
+## Design Rules and design philosophy
+
+To make sure a certain standard of design and manufacturing quality can be maintained, please make sure to stick to this list of rules to account for when taking part in the development.
+
+- only use commercially available hardware and open-source software around the world
+- use DIN/ISO standards whenever possible
+- use components with datasheets whenever possible (i.e. electronics)
+- account for manufacturing tolorances and fitting dimensions (i.e. fitted parts, THREAD INSERTS!!!!)
+- design for 3D-printing manufacturing primarily
+- document your work
