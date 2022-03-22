@@ -28,3 +28,26 @@ To make sure a certain standard of design and manufacturing quality can be maint
 - account for manufacturing tolorances and fitting dimensions (i.e. fitted parts, THREAD INSERTS!!!!)
 - design for 3D-printing manufacturing primarily
 - document your work
+
+---
+
+## Related Projects
+
+### BPNVG Stubbs - Odysee
+
+The original Project:
+
+https://odysee.com/@Stubbs:d/BPNVGMONACLE:9
+
+https://odysee.com/@Stubbs:d/BPNVGFULL:8
+
+https://odysee.com/@Stubbs:d/LensProtector:8
+
+### BVN-Battery Pack
+
+If you need an open-source battery pack for your NODs, be sure to check out the BNV-Battery Pack:
+
+![BNVBP-Render](https://user-images.githubusercontent.com/53179565/159490177-04f4d2af-3734-4870-b43f-f9c39ed24eb5.png)
+
+https://github.com/trisp3ar/BNV-BatteryPack
+
