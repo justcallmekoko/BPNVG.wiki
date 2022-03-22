@@ -1,1 +1,1 @@
-_Footer
+If you are new please feel free to join the Discord and chat with us about ideas: https://discord.com/invite/M2YWpfjAvM
