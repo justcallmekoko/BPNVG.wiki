@@ -1,4 +1,4 @@
-# Welcome to the BPNVG wiki!
+# Darkness goes in and lightness comes out
 
 This is the Wiki for the BPNVG open-source project to connect and share ideas.
 
