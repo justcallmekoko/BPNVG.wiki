@@ -10,7 +10,7 @@ The ground structure of the concept is a sensor signal that is converted from MI
 
 ![DBNVG Konzept](https://user-images.githubusercontent.com/53179565/161342215-d1a75fc4-e0c5-4884-964a-f55f657a527b.png)
 
-We are not incorporating any kind of high-level image processing at the moment. This will be an option in the future. FPGA programming will be done in VHDL.
+We are not incorporating any kind of high-level image processing at the moment. This will be an option in the future.
 
 ## Hardware Concept
 
