@@ -11,7 +11,7 @@ We are working on several different versions of the Bootleg Night Vision concept
 From experience we know that there is a lot of confusion about the catagorization of night vision implementation technologies. That's why we created an overview that will help identifiying devices.
 
 
-![NV](https://user-images.githubusercontent.com/53179565/159459089-59f53577-14b6-4b2b-9bf3-b5ad2ffe3b6e.png)
+-- outdated --
 
 
 If you take part in the development or dicussion, please make sure to use accurate and correct terminology to avoid communication errors.
