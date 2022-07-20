@@ -16,7 +16,8 @@ Binos:
 ---
 ## BPNVG Assembly
 
-You need the following components for one "unit":
+#### You need the following components for one "unit". Repeat this once for a full pair:
+- 1 [Powered Bridge](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/Powered%20Bridge_v3.3.stl)
 - 2 [Sensor Mounts](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/BPNVG%20II%20Sensor%20Mount.stl)
 - 2 [Lens Covers](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/BPNVG%20Shorty%20Pano%20Lens%20Cover.stl)
 - 2 [Camera Spacers](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/Gasket-Spacer_v3.stl)
@@ -30,8 +31,18 @@ You need the following components for one "unit":
 - 2 [display mounts](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/Internal%20Screen%20Mount.stl)
 - 1 [binary housing](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/panoPANOpano.stl)
 - 2 [bi-convex lenses dia = 38 mm, f = 50 mm](https://www.amazon.com/gp/product/B01F9KXRX2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- 12 [thread inserts M4 recommended](https://www.mcmaster.com/94459A160/)
+- 1 [1/4-20 Bolt](https://www.mcmaster.com/91255A540/)
+- 1 [1/4-20 Nut](https://www.mcmaster.com/95479A111/)
+- 13 [thread inserts M4 recommended](https://www.mcmaster.com/94459A160/)
 - 12 ISO 7380 M4x10
+
+#### Powered Bridge parts (one per pair):
+- 1 ["Rectangle"](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/Abdeckung.stl)
+- 1 [Power Button](https://www.amazon.com/dp/B07F9K3F82?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- 1 [Switchcraft female DC jack](https://www.mouser.com/ProductDetail/Switchcraft/PCL722AS?qs=fbkhFuCHoTZJW37LWjLsMA%3D%3D&countryCode=US&currencyCode=USD)
+- 1 [Wilcox dovetail shoe](https://tnvc.com/shop/wilcox-nvg-interface-shoe-for-anpvs-15/)
+- 1 Power cable equipped with a [Switchcraft male DC jack](https://www.mouser.com/ProductDetail/Switchcraft/767KS17?qs=fbkhFuCHoTYXi9ld2EsHWQ%3D%3D&countryCode=US&currencyCode=USD)
+- 1 [Countersunk M4 screw](https://www.mcmaster.com/91294A192/)
 
 ![ChartV3](https://user-images.githubusercontent.com/53179565/159120660-b43a721a-af53-4ed7-a60f-a990bb0d5589.png)
 .
