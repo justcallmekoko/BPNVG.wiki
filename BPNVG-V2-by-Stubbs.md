@@ -11,7 +11,7 @@ Binos:
 // to be added
 
 ---
-This is the BPNVG-assembly.
+## BPNVG Assembly
 
 You need the following components for one "unit":
 - 2 [Sensor Mounts](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/BPNVG%20II%20Sensor%20Mount.stl)
