@@ -10,6 +10,9 @@ Panos:
 Binos:
 // to be added
 
+## Video Demo and Guide
+[![BPNVG Build Guide and Demo](https://i9.ytimg.com/vi/MthrbR4_UAk/mqdefault.jpg?v=61c2ae45&sqp=CNTK4JYG&rs=AOn4CLC80Kcv4NQ3vr-P5bV_9FuIIFnWkQ)](https://www.youtube.com/watch?v=MthrbR4_UAk "BPNVG Build Guide and Demo")
+
 ---
 ## BPNVG Assembly
 
