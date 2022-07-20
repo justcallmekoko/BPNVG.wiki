@@ -44,6 +44,7 @@ Binos:
 - 1 Power cable equipped with a [Switchcraft male DC jack](https://www.mouser.com/ProductDetail/Switchcraft/767KS17?qs=fbkhFuCHoTYXi9ld2EsHWQ%3D%3D&countryCode=US&currencyCode=USD)
 - 1 [Countersunk M4 screw](https://www.mcmaster.com/91294A192/)
 
+#### Assembly
 ![ChartV3](https://user-images.githubusercontent.com/53179565/159120660-b43a721a-af53-4ed7-a60f-a990bb0d5589.png)
 .
 
