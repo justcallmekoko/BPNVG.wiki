@@ -4,7 +4,7 @@
   - [BPNVG Assembly](#bpnvg-assembly)
 - [BPNVG V2 by Stubbs (bino)]()
 
-# BPNVG V2 by Stubbs
+# BPNVG V2 by Stubbs (pano)
 
 The original BPNVG-project by Stubbs was inteded to be build as a panoramic version but adaptations like binoculars have been made too.
 
