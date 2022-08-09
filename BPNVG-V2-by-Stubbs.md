@@ -1,8 +1,11 @@
 # BPNVG Documentation
-- [BPNVG V2 by Stubbs (pano)](#bpnvg-v2-by-stubbs)
+- [BPNVG V2 by Stubbs (pano)](#bpnvg-v2-by-stubbs-pano)
   - [Video Demo and Guide](#video-demo-and-guide)
-  - [BPNVG Assembly](#bpnvg-assembly)
-- [BPNVG V2 by Stubbs (bino)]()
+  - [Pano BPNVG Assembly](#pano-bpnvg-assembly)
+- [BPNVG V2 by Stubbs (bino)](#bpnvg-v2-by-stubbs-bino)
+  - [Bino BPNVG Assembly](#bino-bpnvg-assembly)
+- [3D Printed Parts Kit Assembly](#3d-printed-parts-kit-assembly)
+
 
 # BPNVG V2 by Stubbs (pano)
 
@@ -10,8 +13,7 @@ The original BPNVG-project by Stubbs was inteded to be build as a panoramic vers
 
 ---
 Panos:
-
-![11A0AA55-86D8-4EC0-A0D4-E5E76B03B2C8](https://user-images.githubusercontent.com/53179565/159119958-efba411b-0aa0-4bd3-a583-c7343b9790c5.jpg)
+<p align="left"><img alt="Marauder logo" src="https://user-images.githubusercontent.com/53179565/159119958-efba411b-0aa0-4bd3-a583-c7343b9790c5.jpg" width="500"></p>
 
 Binos:
 // to be added
@@ -20,7 +22,7 @@ Binos:
 [![BPNVG Build Guide and Demo](https://i9.ytimg.com/vi/MthrbR4_UAk/mqdefault.jpg?v=61c2ae45&sqp=CNTK4JYG&rs=AOn4CLC80Kcv4NQ3vr-P5bV_9FuIIFnWkQ)](https://www.youtube.com/watch?v=MthrbR4_UAk "BPNVG Build Guide and Demo")
 
 ---
-## BPNVG Assembly
+## Pano BPNVG Assembly
 
 #### You need the following components for one "unit". Repeat this once for a full pair:
 - 1 [Powered Bridge](https://github.com/justcallmekoko/BPNVG/blob/main/BPNVG/STLs/Powered%20Bridge_v3.3.stl)
@@ -55,3 +57,24 @@ Binos:
 .
 
 All printed components can be printed according to own requirements
+
+# BPNVG V2 by Stubbs (bino)
+
+
+# 3D Printed Parts Kit Assembly
+This section of the documentation is intended for users who have purchased a [parts kit](https://www.tindie.com/products/justcallmekoko/bpnvg-3d-printed-night-vision-goggles/) from the justcallmekoko Tindie store.
+
+#### Your kit should come with:
+- 2 Sensor mounts
+- 2 Sensor adapters
+- 2 Main NVG housings
+- 2 Screen mounts
+- 2 Board mounts
+- 2 Lens rings
+- 2 Spacers
+- 1 Bridge
+- 12 Threaded brass inserts
+- 4 M4x4 Screws
+- 8 M4x8 Screws
+- 2 1/4-20 Nuts
+- 2 1/4-20 Bolts
