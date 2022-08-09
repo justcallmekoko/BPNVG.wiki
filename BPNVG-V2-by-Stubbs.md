@@ -1,3 +1,9 @@
+# BPNVG Documentation
+- [BPNVG V2 by Stubbs (pano)](#bpnvg-v2-by-stubbs)
+  - [Video Demo and Guide](#video-demo-and-guide)
+  - [BPNVG Assembly](#bpnvg-assembly)
+- [BPNVG V2 by Stubbs (bino)]()
+
 # BPNVG V2 by Stubbs
 
 The original BPNVG-project by Stubbs was inteded to be build as a panoramic version but adaptations like binoculars have been made too.
